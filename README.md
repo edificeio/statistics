@@ -26,10 +26,10 @@ Dans le fichier template :
 
 ```
 {
-    "name": "fr.wseduc~stats~[VERSION]",
+    "name": "fr.wseduc~stats~${statsVersion}",
     "config": {
         "main" : "fr.wseduc.stats.Stats",
-        "port" : 8025,
+        "port" : 8225,
         "app-name" : "Statistiques",
         "app-address" : "/stats",
         "app-icon" : "stats-large",
@@ -52,14 +52,7 @@ Le champ `dayDelta` fixe l'agrégation à un jour spécifique. Ici, -1 signifie 
 
 Le champ `overviewAllowedFunctions` est *optionnel*, il limite l'accès du niveau 'projet' ainsi que l'export à une ou des fonctions.
 
-- Associer une route à la configuration du module proxy intégré.
-
-```
-{
-    "location": "/stats",
-	"proxy_pass": "http://localhost:8025"
-}
-```
+Il n'y a plus de route à déclarer : dans le springboard, Traefik envoie `/stats` au module, que vertx-service-launcher enregistre automatiquement (préfixe tiré de `path-prefix`, ou à défaut du nom de la classe `main` en minuscules).
 
 ## Présentation
 
@@ -138,17 +131,11 @@ Controller & Service qui contenant les méthodes d'appel à la base et d'envoi d
 
 ### Modèle frontend
 
-2 types d'objets sont importants dans la logique javascript des statistiques :
+Le front est en TypeScript (`src/main/resources/public/ts/`) :
 
-#### IndicatorContainer
-
-L'objet IndicatorContainer symbolise un groupement d'indicateurs, comme par structure ou par classe. Cet objet défini dans le fichier `model.js` contient toutes les requêtes ajax pour récupérer les différentes valeurs aggrégées utilisées pour calculer les indicateurs restitués.
-
-C'est lui qui contient les données.
-
-#### Indicator
-
-L'objet Indicator symbolise un indicateur à restituer à l'écran, et contient une liste de méthodes de calcul et de visualisation toujours paramétrées par un conteneur.
+- `controller.ts` : contrôleur principal de l'application ;
+- `indicators/` : la classe abstraite `Indicator` (`abstractIndicator.ts`) et ses implémentations par type de graphique (`bar/`, `line/`, `stackedBar/`) ;
+- `services/` : appels à l'API (`stats-api.service.ts`), cache, export, entités (structures, classes) et utilisateur.
 
 
 ### Dépendances et librairies
@@ -169,4 +156,4 @@ Pour qu'un connecteur apparaisse dans les statistiques, il faut qu'il soit du ty
 
 Pour qu'une application (pour laquelle des événements sont collectés) apparaisse dans les statistiques, il est nécessaire d'ajouter le nom court du *verticle* dans le tableau `modules` dans le fichier `src/main/resources/api-allowed-values.json`.
 
-Processus : à l'ajout d'un nouveau module dont le verticle principal est la classe `org.entcore.xxx.xyz.MyVerticle`, il faut donc créer sur master une PR sur le module `statistics` avec l'ajout de la valeur `MyVerticle` au tableau `modules`.
+Processus : à l'ajout d'un nouveau module dont le verticle principal est la classe `org.entcore.xxx.xyz.MyVerticle`, il faut donc créer une PR sur ce dépôt (`stats`) avec l'ajout de la valeur `MyVerticle` au tableau `modules`.
