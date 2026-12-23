@@ -460,7 +460,7 @@ axios@0.16.2:
     follow-redirects "^1.2.3"
     is-buffer "^1.1.5"
 
-axios@^0.15.2, axios@^0.15.3:
+axios@^0.15.3:
   version "0.15.3"
   resolved "https://registry.yarnpkg.com/axios/-/axios-0.15.3.tgz#2c9d638b2e191a08ea1d6cc988eadd6ba5bdc053"
   integrity sha512-w3/VNaraEcDri16lbemQWQGKfaFk9O0IZkzKlLeF5r6WWDv9TkcXkP+MWkRK8FbxwfozY/liI+qtvhV295t3HQ==
@@ -1485,6 +1485,11 @@ des.js@^1.0.0:
     inherits "^2.0.1"
     minimalistic-assert "^1.0.0"
 
+detect-europe-js@^0.1.2:
+  version "0.1.2"
+  resolved "https://registry.yarnpkg.com/detect-europe-js/-/detect-europe-js-0.1.2.tgz#aa76642e05dae786efc2e01a23d4792cd24c7b88"
+  integrity sha512-lgdERlL3u0aUdHocoouzT10d9I89VVhk0qNRmll7mXdGfJT1/wqZ2ZLA4oJAjeACPY5fT1wsbq2AT+GkuInsow==
+
 detect-file@^1.0.0:
   version "1.0.0"
   resolved "https://registry.yarnpkg.com/detect-file/-/detect-file-1.0.0.tgz#f0d66d03672a825cb1b73bdb3fe62310c8e552b7"
@@ -1614,21 +1619,15 @@ enhanced-resolve@~0.9.0:
     memory-fs "^0.2.0"
     tapable "^0.1.8"
 
-entcore-toolkit@^1.0.0, entcore-toolkit@^1.0.1:
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/entcore-toolkit/-/entcore-toolkit-1.2.0.tgz#01ca517b0193db7917e6fcfe0d3cc7ff0756fb7f"
-  integrity sha512-xyZBu6lQMLKfTiZIR3bkEgp58NwTR7NO4kqUOpeMk7BFvHUXUMGEfj0y/61S0Nv4RD3wVzabe6aXcV3P0A+UiQ==
-  dependencies:
-    axios "^0.15.2"
-    core-js "2.4.1"
-    lodash "^4.17.1"
-    merge2 "^1.0.3"
-    typescript "2.1.1"
+"entcore-toolkit@npm:@edifice.io/toolkit@dev":
+  version "2.0.0-dev.7"
+  resolved "https://maven.opendigitaleducation.com/repository/npm-edifice/@edifice.io/toolkit/-/toolkit-2.0.0-dev.7.tgz#8b9052332be4f77d237ee607f9d4c1e3bb6825dd"
+  integrity sha512-hBl1PJ8RGHch7K3+ZpSK8zNlCNcs1fOoOFvYZ/ylQwFXRivIjLkoNnqABAchHZSrjWLTXz0FgIJ99Rl1e3uNmw==
 
-entcore@4.8.14:
-  version "4.8.14"
-  resolved "https://registry.yarnpkg.com/entcore/-/entcore-4.8.14.tgz#bc5bd8b41cb6240b2ce4641598837929295d176c"
-  integrity sha512-CZSdsRM2cuKNpq/WFJ8+zj08UxcuDBpWNJMhGTQ+YuKZqW/Y3Umc8/IJmE4DPU90C0RRYdF5iCoy4CrDg5fIPw==
+"entcore@npm:@edifice.io/infra-front@dev":
+  version "4.8.23-dev.202612151033"
+  resolved "https://maven.opendigitaleducation.com/repository/npm-edifice/@edifice.io/infra-front/-/infra-front-4.8.23-dev.202612151033.tgz#490e30c8b15d48a8b411beac155c1df5f8ebe3ec"
+  integrity sha512-vLyUhF4zAka4jqeGqEMKcI0BluIGFQJphxjq6HSmROW1F3cJiHzT57aH+xtQbGvOIMh07PpJef4Xjdl5VMB5Og==
   dependencies:
     angular "1.8.3"
     angular-route "1.8.3"
@@ -1638,7 +1637,7 @@ entcore@4.8.14:
     conventional-changelog "3.0.6"
     conventional-changelog-cli "2.0.12"
     core-js "^2.4.1"
-    entcore-toolkit "^1.0.0"
+    entcore-toolkit "npm:@edifice.io/toolkit@dev"
     gulp "^4.0.2"
     gulp-rename "^2.0.0"
     gulp-watch "^5.0.1"
@@ -1652,7 +1651,7 @@ entcore@4.8.14:
     rxjs "5.4.2"
     source-map-loader "^0.1.6"
     typescript "2.4.1"
-    ua-parser-js "0.7.28"
+    ua-parser-js "2.0.9"
     uglify-js "^3.0.23"
     uglifyjs-webpack-plugin "^0.4.6"
     underscore "^1.8.3"
@@ -2954,6 +2953,11 @@ is-relative@^1.0.0:
   dependencies:
     is-unc-path "^1.0.0"
 
+is-standalone-pwa@^0.1.1:
+  version "0.1.1"
+  resolved "https://registry.yarnpkg.com/is-standalone-pwa/-/is-standalone-pwa-0.1.1.tgz#7a1b0459471a95378aa0764d5dc0a9cec95f2871"
+  integrity sha512-9Cbovsa52vNQCjdXOzeQq5CnCbAcRk05aU62K20WO372NrTv0NxibLFCK6lQ4/iZEFdEA3p3t2VNOn8AJ53F5g==
+
 is-stream@^1.1.0:
   version "1.1.0"
   resolved "https://registry.yarnpkg.com/is-stream/-/is-stream-1.1.0.tgz#12d4a3dd4e68e0b79ceb8dbc84173ae80d91ca44"
@@ -3384,7 +3388,7 @@ lodash.templatesettings@^4.0.0:
   dependencies:
     lodash._reinterpolate "^3.0.0"
 
-lodash@^4.17.1, lodash@^4.17.14, lodash@^4.17.15, lodash@^4.17.4, lodash@^4.2.1:
+lodash@^4.17.14, lodash@^4.17.15, lodash@^4.17.4, lodash@^4.2.1:
   version "4.17.21"
   resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.21.tgz#679591c564c3bffaae8454cf0b3df370c3d6911c"
   integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
@@ -3573,7 +3577,7 @@ meow@^8.0.0:
     type-fest "^0.18.0"
     yargs-parser "^20.2.3"
 
-merge2@^1.0.2, merge2@^1.0.3, merge2@^1.1.0:
+merge2@^1.0.2, merge2@^1.1.0:
   version "1.4.1"
   resolved "https://registry.yarnpkg.com/merge2/-/merge2-1.4.1.tgz#4368892f885e907455a6fd7dc55c0c9d404990ae"
   integrity sha512-8q7VEgMJW4J8tcfVPy8g09NcQwZdbwFEqhe/WZkoIzjn/3TGDwtOCYtXGxA3O8tPzpczCCDgv+P2P5y00ZJOOg==
@@ -5441,11 +5445,6 @@ typedarray@^0.0.6:
   resolved "https://registry.yarnpkg.com/typedarray/-/typedarray-0.0.6.tgz#867ac74e3864187b1d3d47d996a78ec5c8830777"
   integrity sha512-/aCDEGatGvZ2BIk+HmLf4ifCJFwvKFNb9/JeZPMulfgFracn9QFcAf5GO8B/mweUjSoblS5In0cWhqpfs/5PQA==
 
-typescript@2.1.1:
-  version "2.1.1"
-  resolved "https://registry.yarnpkg.com/typescript/-/typescript-2.1.1.tgz#41c2b64472f529331b2055c0424862b44ce58d42"
-  integrity sha512-BUQIyoprrW/20drNowXsbbxnCpMhmcXwJW1FpvabWa5U4pXMRNDF3Bj4TPYmhNNkIXqmWmBa02e/8O24Z6UVMA==
-
 typescript@2.4.1:
   version "2.4.1"
   resolved "https://registry.yarnpkg.com/typescript/-/typescript-2.4.1.tgz#c3ccb16ddaa0b2314de031e7e6fee89e5ba346bc"
@@ -5456,10 +5455,19 @@ typescript@3.9.5:
   resolved "https://registry.yarnpkg.com/typescript/-/typescript-3.9.5.tgz#586f0dba300cde8be52dd1ac4f7e1009c1b13f36"
   integrity sha512-hSAifV3k+i6lEoCJ2k6R2Z/rp/H3+8sdmcn5NrS3/3kE7+RyZXm9aqvxWqjEXHAd8b0pShatpcdMTvEdvAJltQ==
 
-ua-parser-js@0.7.28:
-  version "0.7.28"
-  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-0.7.28.tgz#8ba04e653f35ce210239c64661685bf9121dec31"
-  integrity sha512-6Gurc1n//gjp9eQNXjD9O3M/sMwVtN5S8Lv9bvOYBfKfDNiIIhqiyi01vMBO45u4zkDE420w/e0se7Vs+sIg+g==
+ua-is-frozen@^0.1.2:
+  version "0.1.2"
+  resolved "https://registry.yarnpkg.com/ua-is-frozen/-/ua-is-frozen-0.1.2.tgz#bfbc5f06336e379590e36beca444188c7dc3a7f3"
+  integrity sha512-RwKDW2p3iyWn4UbaxpP2+VxwqXh0jpvdxsYpZ5j/MLLiQOfbsV5shpgQiw93+KMYQPcteeMQ289MaAFzs3G9pw==
+
+ua-parser-js@2.0.9:
+  version "2.0.9"
+  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-2.0.9.tgz#befd25ded7d3490008463f3d5ea6259ec6316d7a"
+  integrity sha512-OsqGhxyo/wGdLSXMSJxuMGN6H4gDnKz6Fb3IBm4bxZFMnyy0sdf6MN96Ie8tC6z/btdO+Bsy8guxlvLdwT076w==
+  dependencies:
+    detect-europe-js "^0.1.2"
+    is-standalone-pwa "^0.1.1"
+    ua-is-frozen "^0.1.2"
 
 uglify-js@^2.8.29:
   version "2.8.29"
